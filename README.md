@@ -104,3 +104,7 @@ npm run build
 阶段 2 使用虚构账本、内存 Vault 及注入的 Obsidian 接口执行自动测试，包含万级校验基准、打包加载、文件冲突、AI 预览与撤销、触控与键盘交互。原生 Obsidian、移动端真机和真实 AI 服务需独立验收。
 
 [0.54.1 历史验收记录](https://github.com/carrot-tree/carrot-money/blob/v0.54.1/docs/verification.md)
+
+## License
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`），完整条款见 [LICENSE](LICENSE)。
